@@ -1,111 +1,278 @@
 [
   {
-    "timestamp": "2026-12-18T23:37:09.978649+00:00",
+    "timestamp": "2026-12-19T02:40:20.575575+00:00",
     "chain": "solana",
-    "address": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
+    "address": "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump",
     "name": "Unknown",
     "symbol": "UNKNOWN",
-    "pair_address": "9iMuFE3G3aygLAKyykEYLxjLPSsPRL9wD9F46A9XkMeu",
-    "url": "https://dexscreener.com/solana/9imufe3g3ayglakyykeylxjlpssprl9wd9f46a9xkmeu",
+    "pair_address": "6QTyCcqGE2Gtdeg1H962W9JLTps7tunVchQx32YXKCZ",
+    "url": "https://dexscreener.com/solana/6qtyccqge2gtdeg1h962w9jltps7tunvchqx32yxkcz",
     "sources": [
       "DexScreener"
     ],
-    "score": 68,
+    "score": 84,
     "reasons": [
       "Good liquidity",
-      "Good 24h volume",
+      "High 24h volume",
+      "Buy activity stronger",
       "Strong 1h momentum",
       "Recently created pool"
     ],
     "risks": [],
     "metrics": {
-      "price_usd": 0.0002104,
-      "liquidity_usd": 29068.57,
-      "volume_24h_usd": 102808.36,
-      "volume_1h_usd": 93575.85,
-      "buys_1h": 713.0,
-      "sells_1h": 863.0,
-      "buys_24h": 830.0,
-      "sells_24h": 974.0,
-      "change_1h_pct": 470.0,
-      "change_24h_pct": 734.0,
-      "age_minutes": 62.13297713216146
+      "price_usd": 0.0003219,
+      "liquidity_usd": 36776.02,
+      "volume_24h_usd": 469543.78,
+      "volume_1h_usd": 469543.78,
+      "buys_1h": 15926.0,
+      "sells_1h": 1513.0,
+      "buys_24h": 15926.0,
+      "sells_24h": 1513.0,
+      "change_1h_pct": 292.0,
+      "change_24h_pct": 292.0,
+      "age_minutes": 50.47625925292969
     },
     "returns": {},
     "mode": "PAPER_ONLY",
     "onchain_checks": {
       "skip": true,
       "verified": false,
-      "hard_block": true,
-      "status": "FLAGGED",
-      "developer_wallet": "3847JFYXU4eJUFCY4NNtWb9EeVZjBzN2v5uUN69hBDxV",
-      "developer_holding_pct": 44.2281891836154,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "3utYZ7Aqqqe5S2ohuGZsWefQKdPqqkHHzZnqJkPJUgvK",
+      "developer_holding_pct": 0.6323479454852149,
       "bundle_pct": null,
       "reasons": [
-        "Developer owns 44.23% (limit 10.0%)",
+        "Reported developer holding: 0.63%",
         "Bundle concentration UNKNOWN in provider report"
       ],
-      "rugcheck_score": 5573,
+      "rugcheck_score": 55201,
       "rugcheck_risks": [
         {
-          "name": "Single holder ownership",
+          "name": "Creator history of rugged tokens",
           "level": "danger",
-          "value": "44.23%",
-          "description": "One user holds a large amount of the token supply",
-          "score": 4422
-        },
-        {
-          "name": "High holder concentration",
-          "level": "warn",
           "value": "",
-          "description": "The top 10 users hold more than 50% token supply",
-          "score": 1150
+          "description": "Creator has a history of rugging tokens.",
+          "score": 55200
         }
       ]
     },
     "paper_eligible": false,
-    "risk_status": "FLAGGED"
+    "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:11.928139+00:00",
-    "chain": "solana",
-    "address": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
+    "timestamp": "2026-12-19T02:40:24.704265+00:00",
+    "chain": "base",
+    "address": "0xb200000000000000000000d760810b6e858AFfA1",
     "name": "Unknown",
     "symbol": "UNKNOWN",
-    "pair_address": "9UQsZDn6htS5nWTSPZkpAdEfQW6uEnaiEWNHgTnjwwaS",
-    "url": "https://dexscreener.com/solana/9uqszdn6hts5nwtspzkpadefqw6uenaiewnhgtnjwwas",
+    "pair_address": "0x3373b152db8e36e001b6dd6a5a2a05c6add29eee54898b2de0c463b44d38b7a4",
+    "url": "https://dexscreener.com/base/0x3373b152db8e36e001b6dd6a5a2a05c6add29eee54898b2de0c463b44d38b7a4",
     "sources": [
       "DexScreener"
     ],
-    "score": 68,
+    "score": 78,
+    "reasons": [
+      "Good liquidity",
+      "Good 24h volume",
+      "Buy activity stronger",
+      "Strong 1h momentum",
+      "Recently created pool"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 4.042e-05,
+      "liquidity_usd": 27716.57,
+      "volume_24h_usd": 69934.43,
+      "volume_1h_usd": 4283.94,
+      "buys_1h": 58.0,
+      "sells_1h": 29.0,
+      "buys_24h": 1001.0,
+      "sells_24h": 532.0,
+      "change_1h_pct": 35.18,
+      "change_24h_pct": 423.0,
+      "age_minutes": 154.81173744303385
+    },
+    "returns": {},
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "reasons": [
+        "Developer/bundle checks are not configured for this chain"
+      ],
+      "developer_wallet": null,
+      "developer_holding_pct": null,
+      "bundle_pct": null
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:24.152844+00:00",
+    "chain": "solana",
+    "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "6SdBq9wSwdHFS6T5rVDwntZnzCbFNTAr4YnJREz8WVYN",
+    "url": "https://dexscreener.com/solana/6sdbq9wswdhfs6t5rvdwntznzcbfntar4ynjrez8wvyn",
+    "sources": [
+      "DexScreener"
+    ],
+    "score": 69,
+    "reasons": [
+      "Good liquidity",
+      "High 24h volume",
+      "Positive 1h momentum",
+      "Recently created pool"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 0.0003041,
+      "liquidity_usd": 63684.14,
+      "volume_24h_usd": 602769.56,
+      "volume_1h_usd": 65231.68,
+      "buys_1h": 4565.0,
+      "sells_1h": 6674.0,
+      "buys_24h": 14384.0,
+      "sells_24h": 8642.0,
+      "change_1h_pct": 13.76,
+      "change_24h_pct": 496.0,
+      "age_minutes": 160.21921377766927
+    },
+    "returns": {},
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "2qDTt1jf2529ZFtViKWpiDTvsXqD5ncBWwUG8BHC4E43",
+      "developer_holding_pct": null,
+      "bundle_pct": null,
+      "reasons": [
+        "Developer ownership UNKNOWN; no matching holder data",
+        "Bundle concentration UNKNOWN in provider report"
+      ],
+      "rugcheck_score": 401,
+      "rugcheck_risks": [
+        {
+          "name": "Low amount of LP Providers",
+          "level": "warn",
+          "value": "",
+          "description": "Only a few users are providing liquidity",
+          "score": 400
+        }
+      ]
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:30.182255+00:00",
+    "chain": "solana",
+    "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+    "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
+    "sources": [
+      "DexScreener",
+      "GeckoTerminal"
+    ],
+    "score": 53,
+    "reasons": [
+      "Good liquidity",
+      "Good 24h volume",
+      "Buy activity stronger"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 0.0002598,
+      "liquidity_usd": 49532.47,
+      "volume_24h_usd": 194373.35,
+      "volume_1h_usd": 4864.43,
+      "buys_1h": 103.0,
+      "sells_1h": 40.0,
+      "buys_24h": 2847.0,
+      "sells_24h": 1997.0,
+      "change_1h_pct": -7.0,
+      "change_24h_pct": 84.65,
+      "age_minutes": 36329.31970380859
+    },
+    "returns": {
+      "5m_pct": -8.359788359788356,
+      "15m_pct": -8.359788359788356,
+      "30m_pct": -8.359788359788356,
+      "60m_pct": -8.359788359788356,
+      "240m_pct": 1.6431924882629234
+    },
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "PW7A5PMuRKznfdGzjjmKV6thYP4Ck3Xg5HictSZa6zU",
+      "developer_holding_pct": null,
+      "bundle_pct": null,
+      "reasons": [
+        "Developer ownership UNKNOWN; no matching holder data",
+        "Bundle concentration UNKNOWN in provider report"
+      ],
+      "rugcheck_score": 1,
+      "rugcheck_risks": []
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:32.135467+00:00",
+    "chain": "solana",
+    "address": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "HKh8nP2sKst9d2qPNMf6AiTtP3ruSkuHDTY5uqeavJfn",
+    "url": "https://dexscreener.com/solana/hkh8np2skst9d2qpnmf6aittp3ruskuhdty5uqeavjfn",
+    "sources": [
+      "DexScreener"
+    ],
+    "score": 53,
     "reasons": [
       "Minimum liquidity reached",
       "High 24h volume",
-      "Strong 1h momentum",
-      "Recently created pool"
+      "Positive 1h momentum"
     ],
     "risks": [],
     "metrics": {
-      "price_usd": 8.847e-05,
-      "liquidity_usd": 18682.76,
-      "volume_24h_usd": 333477.31,
-      "volume_1h_usd": 278945.02,
-      "buys_1h": 4447.0,
-      "sells_1h": 3083.0,
-      "buys_24h": 6079.0,
-      "sells_24h": 3870.0,
-      "change_1h_pct": 81.62,
-      "change_24h_pct": 268.0,
-      "age_minutes": 71.18213536376953
+      "price_usd": 9.738e-05,
+      "liquidity_usd": 19798.17,
+      "volume_24h_usd": 279123.39,
+      "volume_1h_usd": 2967.12,
+      "buys_1h": 74.0,
+      "sells_1h": 70.0,
+      "buys_24h": 4461.0,
+      "sells_24h": 3634.0,
+      "change_1h_pct": 13.64,
+      "change_24h_pct": 334.0,
+      "age_minutes": 1123.9189240030923
     },
-    "returns": {},
+    "returns": {
+      "5m_pct": 5.790331341662136,
+      "15m_pct": 5.790331341662136,
+      "30m_pct": 5.790331341662136,
+      "60m_pct": 5.790331341662136,
+      "240m_pct": 228.21031344792723
+    },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
       "skip": true,
       "verified": false,
       "hard_block": false,
       "status": "UNKNOWN",
-      "developer_wallet": "F3U2kSpFbnHSzWhSEJQvUKvbriLEpLsQvdMNHtasG4qd",
+      "developer_wallet": "HarSvh7F2TDGr9ETfJmtz3daWQ9FT8myeQFteRShcku5",
       "developer_holding_pct": null,
       "bundle_pct": null,
       "reasons": [
@@ -119,36 +286,35 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:10.842850+00:00",
-    "chain": "solana",
-    "address": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+    "timestamp": "2026-12-19T02:40:22.896647+00:00",
+    "chain": "bsc",
+    "address": "0x3a316eAAc52712f8B1c61bfAB76BD6b54d7fABb8",
     "name": "Unknown",
     "symbol": "UNKNOWN",
-    "pair_address": "DL7JtYRq8jmP3iqis8XWQ1R1ZoS97mtJucoLuqZDypEh",
-    "url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
+    "pair_address": "0x3eC639c0de5d5224eA304aDdbcfB755980306419",
+    "url": "https://dexscreener.com/bsc/0x3ec639c0de5d5224ea304addbcfb755980306419",
     "sources": [
       "DexScreener"
     ],
-    "score": 62,
+    "score": 52,
     "reasons": [
       "Minimum liquidity reached",
       "Good 24h volume",
-      "Strong 1h momentum",
-      "Recently created pool"
+      "Strong 1h momentum"
     ],
     "risks": [],
     "metrics": {
-      "price_usd": 3.289e-05,
-      "liquidity_usd": 10762.58,
-      "volume_24h_usd": 131294.61,
-      "volume_1h_usd": 131294.61,
-      "buys_1h": 2199.0,
-      "sells_1h": 2090.0,
-      "buys_24h": 2199.0,
-      "sells_24h": 2090.0,
-      "change_1h_pct": 33.45,
-      "change_24h_pct": 33.45,
-      "age_minutes": 25.71404716389974
+      "price_usd": 5.06e-05,
+      "liquidity_usd": 18341.96,
+      "volume_24h_usd": 74740.02,
+      "volume_1h_usd": 5908.34,
+      "buys_1h": 41.0,
+      "sells_1h": 23.0,
+      "buys_24h": 445.0,
+      "sells_24h": 278.0,
+      "change_1h_pct": 52.52,
+      "change_24h_pct": 26.3,
+      "age_minutes": 1579.9316104858399
     },
     "returns": {},
     "mode": "PAPER_ONLY",
@@ -157,7 +323,60 @@
       "verified": false,
       "hard_block": false,
       "status": "UNKNOWN",
-      "developer_wallet": "8HaeSRuke3DdnKbFmo2R8RLyVUjUwpatt97NLfTu1QmZ",
+      "reasons": [
+        "Developer/bundle checks are not configured for this chain"
+      ],
+      "developer_wallet": null,
+      "developer_holding_pct": null,
+      "bundle_pct": null
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:27.913173+00:00",
+    "chain": "solana",
+    "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+    "sources": [
+      "DexScreener"
+    ],
+    "score": 49,
+    "reasons": [
+      "Strong liquidity",
+      "Good 24h volume",
+      "Buy activity stronger"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 0.0003598,
+      "liquidity_usd": 101284.25,
+      "volume_24h_usd": 62366.51,
+      "volume_1h_usd": 1148.96,
+      "buys_1h": 1006.0,
+      "sells_1h": 352.0,
+      "buys_24h": 9026.0,
+      "sells_24h": 3454.0,
+      "change_1h_pct": 1.04,
+      "change_24h_pct": 7.0,
+      "age_minutes": 336691.4485524577
+    },
+    "returns": {
+      "5m_pct": 3.688760806916447,
+      "15m_pct": 3.688760806916447,
+      "30m_pct": 3.688760806916447,
+      "60m_pct": 3.688760806916447
+    },
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "9wgvwps9qK5jNniC5RJdrYCfaV3CLKTnxYVqBjXwegEV",
       "developer_holding_pct": null,
       "bundle_pct": null,
       "reasons": [
@@ -171,7 +390,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:15.567443+00:00",
+    "timestamp": "2026-12-19T02:40:28.223428+00:00",
     "chain": "solana",
     "address": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
     "name": "Unknown",
@@ -181,30 +400,34 @@
     "sources": [
       "DexScreener"
     ],
-    "score": 59,
+    "score": 49,
     "reasons": [
       "Good liquidity",
-      "High 24h volume",
-      "Recently created pool"
+      "High 24h volume"
     ],
     "risks": [
       "Negative 1h momentum",
       "Unusually high volume/liquidity ratio"
     ],
     "metrics": {
-      "price_usd": 0.0001952,
-      "liquidity_usd": 56176.64,
-      "volume_24h_usd": 1843915.02,
-      "volume_1h_usd": 82665.24,
-      "buys_1h": 2509.0,
-      "sells_1h": 1963.0,
-      "buys_24h": 22670.0,
-      "sells_24h": 16172.0,
-      "change_1h_pct": -21.96,
-      "change_24h_pct": 145.0,
-      "age_minutes": 184.1761237874349
+      "price_usd": 0.0001522,
+      "liquidity_usd": 50418.57,
+      "volume_24h_usd": 2053420.04,
+      "volume_1h_usd": 52902.3,
+      "buys_1h": 2511.0,
+      "sells_1h": 1504.0,
+      "buys_24h": 30559.0,
+      "sells_24h": 20951.0,
+      "change_1h_pct": -14.97,
+      "change_24h_pct": 91.23,
+      "age_minutes": 367.38705677083334
     },
-    "returns": {},
+    "returns": {
+      "5m_pct": -22.028688524590155,
+      "15m_pct": -22.028688524590155,
+      "30m_pct": -22.028688524590155,
+      "60m_pct": -22.028688524590155
+    },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
       "skip": true,
@@ -233,453 +456,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:28.387888+00:00",
-    "chain": "base",
-    "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "name": "VVV / WETH 0.276%",
-    "symbol": "VVV",
-    "pair_address": "0x01784ef301D79e4B2DF3a21ad9a536d4cF09A5Ce",
-    "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
-    "sources": [
-      "GeckoTerminal"
-    ],
-    "score": 55,
-    "reasons": [
-      "Strong liquidity",
-      "High 24h volume",
-      "Buy activity stronger"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 28.31,
-      "liquidity_usd": 6970523.06,
-      "volume_24h_usd": 482563.46,
-      "volume_1h_usd": 8388.4,
-      "buys_1h": 350.0,
-      "sells_1h": 39.0,
-      "buys_24h": 9080.0,
-      "sells_24h": 534.0,
-      "change_1h_pct": -0.1,
-      "change_24h_pct": 9.38,
-      "age_minutes": 994012.7564643351
-    },
-    "returns": {
-      "5m_pct": 3.095411507647472,
-      "15m_pct": 3.095411507647472,
-      "30m_pct": 3.095411507647472,
-      "60m_pct": 3.095411507647472,
-      "240m_pct": 2.982902873772275,
-      "1440m_pct": 8.62558514312024
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "reasons": [
-        "Developer/bundle checks are not configured for this chain"
-      ],
-      "developer_wallet": null,
-      "developer_holding_pct": null,
-      "bundle_pct": null
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:28.290854+00:00",
-    "chain": "base",
-    "address": "0xb20000000000000000000078ee7ce2fe4908108c",
-    "name": "NVDAc / USDC 0.487%",
-    "symbol": "NVDAc",
-    "pair_address": "0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
-    "url": "https://dexscreener.com/base/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
-    "sources": [
-      "GeckoTerminal"
-    ],
-    "score": 55,
-    "reasons": [
-      "Strong liquidity",
-      "High 24h volume"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 141.36,
-      "liquidity_usd": 4443492.33,
-      "volume_24h_usd": 29700619.74,
-      "volume_1h_usd": 1407305.9,
-      "buys_1h": 410.0,
-      "sells_1h": 297.0,
-      "buys_24h": 8625.0,
-      "sells_24h": 7640.0,
-      "change_1h_pct": 0.14,
-      "change_24h_pct": 5.42,
-      "age_minutes": null
-    },
-    "returns": {
-      "5m_pct": 0.9620535236013916,
-      "15m_pct": 0.9620535236013916,
-      "30m_pct": 0.9620535236013916,
-      "60m_pct": 0.9620535236013916,
-      "240m_pct": 4.742145820984001,
-      "1440m_pct": 5.610758311542785
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "reasons": [
-        "Developer/bundle checks are not configured for this chain"
-      ],
-      "developer_wallet": null,
-      "developer_holding_pct": null,
-      "bundle_pct": null
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:16.980697+00:00",
-    "chain": "solana",
-    "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
-    "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 53,
-    "reasons": [
-      "Good liquidity",
-      "Good 24h volume",
-      "Buy activity stronger"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 0.0002835,
-      "liquidity_usd": 50985.87,
-      "volume_24h_usd": 182977.63,
-      "volume_1h_usd": 24437.5,
-      "buys_1h": 356.0,
-      "sells_1h": 151.0,
-      "buys_24h": 2608.0,
-      "sells_24h": 1938.0,
-      "change_1h_pct": -8.21,
-      "change_24h_pct": 83.11,
-      "age_minutes": 36146.09967791748
-    },
-    "returns": {
-      "5m_pct": 10.915492957746498,
-      "15m_pct": 10.915492957746498,
-      "30m_pct": 10.915492957746498,
-      "60m_pct": 10.915492957746498
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "PW7A5PMuRKznfdGzjjmKV6thYP4Ck3Xg5HictSZa6zU",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:19.522609+00:00",
-    "chain": "solana",
-    "address": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq",
-    "url": "https://dexscreener.com/solana/hptcnkbheckarmc6nznrarkdbtxk5qhduvj9224mjnkq",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 53,
-    "reasons": [
-      "Good liquidity",
-      "Good 24h volume",
-      "Buy activity stronger"
-    ],
-    "risks": [
-      "Negative 1h momentum"
-    ],
-    "metrics": {
-      "price_usd": 0.0001499,
-      "liquidity_usd": 27986.41,
-      "volume_24h_usd": 164223.47,
-      "volume_1h_usd": 7506.5,
-      "buys_1h": 180.0,
-      "sells_1h": 57.0,
-      "buys_24h": 2282.0,
-      "sells_24h": 1985.0,
-      "change_1h_pct": -15.35,
-      "change_24h_pct": 78.6,
-      "age_minutes": 4114.992043037923
-    },
-    "returns": {
-      "5m_pct": -25.902125556104792,
-      "15m_pct": -25.902125556104792,
-      "30m_pct": -25.902125556104792,
-      "60m_pct": -25.902125556104792,
-      "240m_pct": -0.26613439787090964
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "GP6QpQf8RQSSKEodi1QCEyRFGrTkRvfjh32B9oS2W2z5",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:12.542963+00:00",
-    "chain": "solana",
-    "address": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "75X1CQaGSuL7kgHmhnQANCCbq7ip7bR7Acg34DJrpocA",
-    "url": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 53,
-    "reasons": [
-      "Minimum liquidity reached",
-      "High 24h volume",
-      "Recently created pool"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 9.232e-05,
-      "liquidity_usd": 19033.06,
-      "volume_24h_usd": 309397.23,
-      "volume_1h_usd": 85201.25,
-      "buys_1h": 980.0,
-      "sells_1h": 753.0,
-      "buys_24h": 2776.0,
-      "sells_24h": 2511.0,
-      "change_1h_pct": 5.33,
-      "change_24h_pct": 273.0,
-      "age_minutes": 92.34238243815105
-    },
-    "returns": {},
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "4rJtEgybJ2XQHEjv13FtUGUVFCQgqGmbKMhprBKLThRG",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:18.596670+00:00",
-    "chain": "solana",
-    "address": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "HKh8nP2sKst9d2qPNMf6AiTtP3ruSkuHDTY5uqeavJfn",
-    "url": "https://dexscreener.com/solana/hkh8np2skst9d2qpnmf6aittp3ruskuhdty5uqeavjfn",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 53,
-    "reasons": [
-      "Minimum liquidity reached",
-      "High 24h volume",
-      "Positive 1h momentum"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 9.205e-05,
-      "liquidity_usd": 18916.74,
-      "volume_24h_usd": 256300.95,
-      "volume_1h_usd": 23252.71,
-      "buys_1h": 300.0,
-      "sells_1h": 256.0,
-      "buys_24h": 4045.0,
-      "sells_24h": 3293.0,
-      "change_1h_pct": 12.67,
-      "change_24h_pct": 310.0,
-      "age_minutes": 940.6932774007162
-    },
-    "returns": {
-      "5m_pct": 210.24603977081227,
-      "15m_pct": 210.24603977081227,
-      "30m_pct": 210.24603977081227,
-      "60m_pct": 210.24603977081227
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "HarSvh7F2TDGr9ETfJmtz3daWQ9FT8myeQFteRShcku5",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:13.570404+00:00",
-    "chain": "solana",
-    "address": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "HBH1kVDiGGRDCYmbkHL5yBZMFYi6fSxsBUetkfP6HcqV",
-    "url": "https://dexscreener.com/solana/hbh1kvdiggrdcymbkhl5ybzmfyi6fsxsbuetkfp6hcqv",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 53,
-    "reasons": [
-      "Minimum liquidity reached",
-      "High 24h volume",
-      "Recently created pool"
-    ],
-    "risks": [
-      "Unusually high volume/liquidity ratio"
-    ],
-    "metrics": {
-      "price_usd": 8.11e-05,
-      "liquidity_usd": 18241.31,
-      "volume_24h_usd": 521355.56,
-      "volume_1h_usd": 231031.36,
-      "buys_1h": 3788.0,
-      "sells_1h": 2837.0,
-      "buys_24h": 10006.0,
-      "sells_24h": 7707.0,
-      "change_1h_pct": 2.74,
-      "change_24h_pct": 248.0,
-      "age_minutes": 121.65950646972657
-    },
-    "returns": {},
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "EZaYPfjzT1794ecTGKaSoCagMFjEomsGcv5JYRfkdvUP",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 7201,
-      "rugcheck_risks": [
-        {
-          "name": "Creator history of rugged tokens",
-          "level": "danger",
-          "value": "",
-          "description": "Creator has a history of rugging tokens.",
-          "score": 7200
-        }
-      ]
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:28.606498+00:00",
-    "chain": "base",
-    "address": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-    "name": "O / USDC 0.254%",
-    "symbol": "O",
-    "pair_address": "0x1FB0642cFA71994B7572a104d99CfeC6B58615E4",
-    "url": "https://dexscreener.com/base/0x1fb0642cfa71994b7572a104d99cfec6b58615e4",
-    "sources": [
-      "GeckoTerminal"
-    ],
-    "score": 49,
-    "reasons": [
-      "Good liquidity",
-      "High 24h volume"
-    ],
-    "risks": [
-      "Unusually high volume/liquidity ratio"
-    ],
-    "metrics": {
-      "price_usd": 0.778,
-      "liquidity_usd": 49761.76,
-      "volume_24h_usd": 1567596.55,
-      "volume_1h_usd": 545655.86,
-      "buys_1h": 973.0,
-      "sells_1h": 1367.0,
-      "buys_24h": 7901.0,
-      "sells_24h": 7884.0,
-      "change_1h_pct": -0.73,
-      "change_24h_pct": -33.48,
-      "age_minutes": null
-    },
-    "returns": {
-      "5m_pct": -0.8790928780736396,
-      "15m_pct": -0.8790928780736396,
-      "30m_pct": -0.8790928780736396,
-      "60m_pct": -0.8790928780736396
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "reasons": [
-        "Developer/bundle checks are not configured for this chain"
-      ],
-      "developer_wallet": null,
-      "developer_holding_pct": null,
-      "bundle_pct": null
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:16.828972+00:00",
+    "timestamp": "2026-12-19T02:40:26.047514+00:00",
     "chain": "solana",
     "address": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
     "name": "Unknown",
@@ -695,26 +472,28 @@
       "Good 24h volume",
       "Buy activity stronger"
     ],
-    "risks": [],
+    "risks": [
+      "Negative 1h momentum"
+    ],
     "metrics": {
-      "price_usd": 7.137e-05,
-      "liquidity_usd": 16339.99,
-      "volume_24h_usd": 134064.55,
-      "volume_1h_usd": 4878.02,
-      "buys_1h": 349.0,
-      "sells_1h": 169.0,
-      "buys_24h": 7780.0,
-      "sells_24h": 4333.0,
-      "change_1h_pct": 7.33,
-      "change_24h_pct": 198.0,
-      "age_minutes": 1380.6138157511393
+      "price_usd": 4.301e-05,
+      "liquidity_usd": 12693.11,
+      "volume_24h_usd": 117531.49,
+      "volume_1h_usd": 16041.36,
+      "buys_1h": 781.0,
+      "sells_1h": 342.0,
+      "buys_24h": 7924.0,
+      "sells_24h": 4304.0,
+      "change_1h_pct": -48.19,
+      "change_24h_pct": 35.36,
+      "age_minutes": 1563.7674580362955
     },
     "returns": {
-      "5m_pct": 102.18130311614732,
-      "15m_pct": 102.18130311614732,
-      "30m_pct": 102.18130311614732,
-      "60m_pct": 102.18130311614732,
-      "240m_pct": 97.81042128603106
+      "5m_pct": -39.736583998879084,
+      "15m_pct": -39.736583998879084,
+      "30m_pct": -39.736583998879084,
+      "60m_pct": -39.736583998879084,
+      "240m_pct": 21.841359773371117
     },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
@@ -744,15 +523,15 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:28.348370+00:00",
-    "chain": "base",
-    "address": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-    "name": "REI / WETH 0.082%",
-    "symbol": "REI",
-    "pair_address": "0x8Ea1727d4EDE95a7Eb006A97aa315f122Fe0af5B",
-    "url": "https://dexscreener.com/base/0x8ea1727d4ede95a7eb006a97aa315f122fe0af5b",
+    "timestamp": "2026-12-19T02:40:33.923301+00:00",
+    "chain": "solana",
+    "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "name": "Pump",
+    "symbol": "PUMP",
+    "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+    "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
     "sources": [
-      "GeckoTerminal"
+      "DexScreener"
     ],
     "score": 45,
     "reasons": [
@@ -761,24 +540,25 @@
     ],
     "risks": [],
     "metrics": {
-      "price_usd": 0.007337,
-      "liquidity_usd": 959011.19,
-      "volume_24h_usd": 314738.86,
-      "volume_1h_usd": 5344.7,
-      "buys_1h": 7.0,
-      "sells_1h": 6.0,
-      "buys_24h": 948.0,
-      "sells_24h": 622.0,
-      "change_1h_pct": 0.22,
-      "change_24h_pct": 25.4,
-      "age_minutes": null
+      "price_usd": 0.002828,
+      "liquidity_usd": 19236341.82,
+      "volume_24h_usd": 1873651.45,
+      "volume_1h_usd": 70158.46,
+      "buys_1h": 186.0,
+      "sells_1h": 154.0,
+      "buys_24h": 4625.0,
+      "sells_24h": 5427.0,
+      "change_1h_pct": 1.08,
+      "change_24h_pct": 10.57,
+      "age_minutes": 752264.7487209555
     },
     "returns": {
-      "5m_pct": 0.2596337797212245,
-      "15m_pct": 0.2596337797212245,
-      "30m_pct": 0.2596337797212245,
-      "60m_pct": 0.2596337797212245,
-      "240m_pct": -0.20402611534277026
+      "5m_pct": 2.389572773352633,
+      "15m_pct": 2.389572773352633,
+      "30m_pct": 2.389572773352633,
+      "60m_pct": 2.389572773352633,
+      "240m_pct": 1.9099099099098904,
+      "1440m_pct": 11.558185404339238
     },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
@@ -786,18 +566,135 @@
       "verified": false,
       "hard_block": false,
       "status": "UNKNOWN",
-      "reasons": [
-        "Developer/bundle checks are not configured for this chain"
-      ],
-      "developer_wallet": null,
+      "developer_wallet": "Doa8F9eugaAHpCBmfmShKV1BhKN9xyaEDg1mTsonW5p8",
       "developer_holding_pct": null,
-      "bundle_pct": null
+      "bundle_pct": null,
+      "reasons": [
+        "Developer ownership UNKNOWN; no matching holder data",
+        "Bundle concentration UNKNOWN in provider report"
+      ],
+      "rugcheck_score": 1,
+      "rugcheck_risks": []
     },
     "paper_eligible": false,
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:17.141659+00:00",
+    "timestamp": "2026-12-19T02:40:25.208474+00:00",
+    "chain": "solana",
+    "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+    "sources": [
+      "DexScreener"
+    ],
+    "score": 43,
+    "reasons": [
+      "Good liquidity",
+      "Good 24h volume",
+      "Buy activity stronger"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 0.001096,
+      "liquidity_usd": 65582.15,
+      "volume_24h_usd": 53000.05,
+      "volume_1h_usd": 1627.31,
+      "buys_1h": 10.0,
+      "sells_1h": 5.0,
+      "buys_24h": 20063.0,
+      "sells_24h": 6950.0,
+      "change_1h_pct": -4.88,
+      "change_24h_pct": -15.38,
+      "age_minutes": 16089.370140478515
+    },
+    "returns": {
+      "5m_pct": -9.794238683127565,
+      "15m_pct": -9.794238683127565,
+      "30m_pct": -9.794238683127565,
+      "60m_pct": -9.794238683127565,
+      "240m_pct": -9.794238683127565,
+      "1440m_pct": -8.361204013377932
+    },
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "11111111111111111111111111111111",
+      "developer_holding_pct": null,
+      "bundle_pct": null,
+      "reasons": [
+        "Developer ownership UNKNOWN; no matching holder data",
+        "Bundle concentration UNKNOWN in provider report"
+      ],
+      "rugcheck_score": 1,
+      "rugcheck_risks": []
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:33.286267+00:00",
+    "chain": "solana",
+    "address": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+    "name": "Unknown",
+    "symbol": "UNKNOWN",
+    "pair_address": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq",
+    "url": "https://dexscreener.com/solana/hptcnkbheckarmc6nznrarkdbtxk5qhduvj9224mjnkq",
+    "sources": [
+      "DexScreener"
+    ],
+    "score": 43,
+    "reasons": [
+      "Good liquidity",
+      "Good 24h volume"
+    ],
+    "risks": [],
+    "metrics": {
+      "price_usd": 0.000186,
+      "liquidity_usd": 31764.19,
+      "volume_24h_usd": 148927.58,
+      "volume_1h_usd": 4173.14,
+      "buys_1h": 55.0,
+      "sells_1h": 31.0,
+      "buys_24h": 2000.0,
+      "sells_24h": 1882.0,
+      "change_1h_pct": 0.41,
+      "change_24h_pct": 164.0,
+      "age_minutes": 4298.221437320964
+    },
+    "returns": {
+      "5m_pct": 24.082721814543007,
+      "15m_pct": 24.082721814543007,
+      "30m_pct": 24.082721814543007,
+      "60m_pct": 24.082721814543007,
+      "240m_pct": -8.057340583292149
+    },
+    "mode": "PAPER_ONLY",
+    "onchain_checks": {
+      "skip": true,
+      "verified": false,
+      "hard_block": false,
+      "status": "UNKNOWN",
+      "developer_wallet": "GP6QpQf8RQSSKEodi1QCEyRFGrTkRvfjh32B9oS2W2z5",
+      "developer_holding_pct": null,
+      "bundle_pct": null,
+      "reasons": [
+        "Developer ownership UNKNOWN; no matching holder data",
+        "Bundle concentration UNKNOWN in provider report"
+      ],
+      "rugcheck_score": 1,
+      "rugcheck_risks": []
+    },
+    "paper_eligible": false,
+    "risk_status": "UNKNOWN"
+  },
+  {
+    "timestamp": "2026-12-19T02:40:30.610944+00:00",
     "chain": "solana",
     "address": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
     "name": "Unknown",
@@ -814,27 +711,27 @@
       "High 24h volume"
     ],
     "risks": [
-      "Negative 1h momentum",
       "Unusually high volume/liquidity ratio"
     ],
     "metrics": {
-      "price_usd": 3.689e-05,
-      "liquidity_usd": 12150.07,
-      "volume_24h_usd": 505995.26,
-      "volume_1h_usd": 15469.36,
-      "buys_1h": 327.0,
-      "sells_1h": 278.0,
-      "buys_24h": 12523.0,
-      "sells_24h": 9708.0,
-      "change_1h_pct": -30.64,
-      "change_24h_pct": 59.96,
-      "age_minutes": 453.9023606119792
+      "price_usd": 3.617e-05,
+      "liquidity_usd": 12242.8,
+      "volume_24h_usd": 530472.29,
+      "volume_1h_usd": 9867.76,
+      "buys_1h": 244.0,
+      "sells_1h": 184.0,
+      "buys_24h": 13237.0,
+      "sells_24h": 10257.0,
+      "change_1h_pct": -6.23,
+      "change_24h_pct": 56.8,
+      "age_minutes": 637.1268486572266
     },
     "returns": {
-      "5m_pct": -33.6272040302267,
-      "15m_pct": -33.6272040302267,
-      "30m_pct": -33.6272040302267,
-      "60m_pct": -33.6272040302267
+      "5m_pct": -1.9517484413120068,
+      "15m_pct": -1.9517484413120068,
+      "30m_pct": -1.9517484413120068,
+      "60m_pct": -1.9517484413120068,
+      "240m_pct": -34.92263404102195
     },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
@@ -856,7 +753,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:24.799964+00:00",
+    "timestamp": "2026-12-19T02:40:39.258154+00:00",
     "chain": "solana",
     "address": "C69newH2XmowHMsfSnLzNdWYkJr5AmeqET7bj1wMQe9N",
     "name": "Ritual",
@@ -876,16 +773,16 @@
     ],
     "metrics": {
       "price_usd": 0.2729,
-      "liquidity_usd": 272720399.81,
-      "volume_24h_usd": 383334.94,
-      "volume_1h_usd": 66.26,
+      "liquidity_usd": 272720295.52,
+      "volume_24h_usd": 470294.22,
+      "volume_1h_usd": 45225.26,
       "buys_1h": 3.0,
       "sells_1h": 3.0,
-      "buys_24h": 50.0,
-      "sells_24h": 50.0,
+      "buys_24h": 59.0,
+      "sells_24h": 59.0,
       "change_1h_pct": 0.0,
       "change_24h_pct": 0.0,
-      "age_minutes": 23519.97999877116
+      "age_minutes": 23703.220968591308
     },
     "returns": {
       "5m_pct": 0.0,
@@ -902,13 +799,13 @@
       "hard_block": false,
       "status": "UNKNOWN",
       "developer_wallet": "BZWLSFPHXmMPCcEJJdRtGS6vaUf4omVLf9AKFHBEywwS",
-      "developer_holding_pct": 9.985925019985924e-05,
+      "developer_holding_pct": 0.0001205657991205658,
       "bundle_pct": null,
       "reasons": [
         "Reported developer holding: 0.00%",
         "Bundle concentration UNKNOWN in provider report"
       ],
-      "rugcheck_score": 24439,
+      "rugcheck_score": 24491,
       "rugcheck_risks": [
         {
           "name": "Large Amount of LP Unlocked",
@@ -927,9 +824,9 @@
         {
           "name": "Low Liquidity",
           "level": "danger",
-          "value": "$61.62",
+          "value": "$9.54",
           "description": "Low amount of liquidity in the token pool",
-          "score": 2938
+          "score": 2990
         },
         {
           "name": "Low amount of LP Providers",
@@ -944,7 +841,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:26.373916+00:00",
+    "timestamp": "2026-12-19T02:40:42.128217+00:00",
     "chain": "solana",
     "address": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3",
     "name": "Memecoin",
@@ -964,16 +861,16 @@
     ],
     "metrics": {
       "price_usd": 0.0006426,
-      "liquidity_usd": 64110002.08,
-      "volume_24h_usd": 985031.04,
-      "volume_1h_usd": 66.26,
+      "liquidity_usd": 64109720.85,
+      "volume_24h_usd": 871480.31,
+      "volume_1h_usd": 45225.26,
       "buys_1h": 3.0,
       "sells_1h": 3.0,
-      "buys_24h": 53.0,
-      "sells_24h": 54.0,
+      "buys_24h": 61.0,
+      "sells_24h": 62.0,
       "change_1h_pct": 0.0,
       "change_24h_pct": -0.06,
-      "age_minutes": 23508.639564538575
+      "age_minutes": 23691.902136206056
     },
     "returns": {
       "5m_pct": 0.0,
@@ -990,7 +887,7 @@
       "hard_block": false,
       "status": "UNKNOWN",
       "developer_wallet": "BZWLSFPHXmMPCcEJJdRtGS6vaUf4omVLf9AKFHBEywwS",
-      "developer_holding_pct": 0.0005414162799494141,
+      "developer_holding_pct": 0.0007669869442916699,
       "bundle_pct": null,
       "reasons": [
         "Reported developer holding: 0.00%",
@@ -1025,117 +922,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:20.249954+00:00",
-    "chain": "solana",
-    "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-    "name": "Pump",
-    "symbol": "PUMP",
-    "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-    "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 40,
-    "reasons": [
-      "Strong liquidity",
-      "High 24h volume"
-    ],
-    "risks": [
-      "Sell activity stronger"
-    ],
-    "metrics": {
-      "price_usd": 0.002762,
-      "liquidity_usd": 19010378.51,
-      "volume_24h_usd": 1819586.38,
-      "volume_1h_usd": 37580.75,
-      "buys_1h": 90.0,
-      "sells_1h": 176.0,
-      "buys_24h": 4598.0,
-      "sells_24h": 5413.0,
-      "change_1h_pct": 0.67,
-      "change_24h_pct": 10.04,
-      "age_minutes": 752081.5208318807
-    },
-    "returns": {
-      "5m_pct": -0.4684684684684637,
-      "15m_pct": -0.4684684684684637,
-      "30m_pct": -0.4684684684684637,
-      "60m_pct": -0.4684684684684637,
-      "240m_pct": 6.517547242576183,
-      "1440m_pct": 8.954635108481268
-    },
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "Doa8F9eugaAHpCBmfmShKV1BhKN9xyaEDg1mTsonW5p8",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:15.314779+00:00",
-    "chain": "solana",
-    "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
-    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-    "sources": [
-      "DexScreener"
-    ],
-    "score": 37,
-    "reasons": [
-      "Good liquidity",
-      "Minimum volume reached",
-      "Buy activity stronger"
-    ],
-    "risks": [],
-    "metrics": {
-      "price_usd": 0.000347,
-      "liquidity_usd": 97969.13,
-      "volume_24h_usd": 47271.59,
-      "volume_1h_usd": 9419.79,
-      "buys_1h": 1242.0,
-      "sells_1h": 479.0,
-      "buys_24h": 5471.0,
-      "sells_24h": 2153.0,
-      "change_1h_pct": 2.19,
-      "change_24h_pct": 2.96,
-      "age_minutes": 336508.23857928877
-    },
-    "returns": {},
-    "mode": "PAPER_ONLY",
-    "onchain_checks": {
-      "skip": true,
-      "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "9wgvwps9qK5jNniC5RJdrYCfaV3CLKTnxYVqBjXwegEV",
-      "developer_holding_pct": null,
-      "bundle_pct": null,
-      "reasons": [
-        "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
-      ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
-    },
-    "paper_eligible": false,
-    "risk_status": "UNKNOWN"
-  },
-  {
-    "timestamp": "2026-12-18T23:37:25.008380+00:00",
+    "timestamp": "2026-12-19T02:40:39.518129+00:00",
     "chain": "solana",
     "address": "3DrmQ144kzEx5ntNWbjGfH3D8NhGw2KeCNUCeUGUHM9C",
     "name": "Moonriver",
@@ -1156,15 +943,15 @@
     "metrics": {
       "price_usd": 3.2,
       "liquidity_usd": 3200023523.18,
-      "volume_24h_usd": 115653.79,
-      "volume_1h_usd": 34998.21,
+      "volume_24h_usd": 115662.51,
+      "volume_1h_usd": 8.45,
       "buys_1h": 1.0,
       "sells_1h": 1.0,
-      "buys_24h": 8.0,
-      "sells_24h": 8.0,
+      "buys_24h": 10.0,
+      "sells_24h": 10.0,
       "change_1h_pct": 0.0,
       "change_24h_pct": 0.0,
-      "age_minutes": 112730.11680572917
+      "age_minutes": 112913.358634847
     },
     "returns": {
       "5m_pct": 0.0,
@@ -1223,7 +1010,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:25.217660+00:00",
+    "timestamp": "2026-12-19T02:40:39.754624+00:00",
     "chain": "solana",
     "address": "Ap7P8D58T3Z7QL6wg1zs9YQJbffJyjvwBRnEwLGDg4mQ",
     "name": "Eastern Oil Supply",
@@ -1244,15 +1031,15 @@
     "metrics": {
       "price_usd": 0.0002099,
       "liquidity_usd": 209773930.24,
-      "volume_24h_usd": 79238.22,
+      "volume_24h_usd": 79238.48,
       "volume_1h_usd": 0.0,
       "buys_1h": 0.0,
       "sells_1h": 0.0,
-      "buys_24h": 3.0,
-      "sells_24h": 3.0,
+      "buys_24h": 4.0,
+      "sells_24h": 4.0,
       "change_1h_pct": 0.0,
       "change_24h_pct": 0.0,
-      "age_minutes": 287390.72029371746
+      "age_minutes": 287573.9625764201
     },
     "returns": {
       "5m_pct": 0.0,
@@ -1311,7 +1098,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:20.604361+00:00",
+    "timestamp": "2026-12-19T02:40:34.329289+00:00",
     "chain": "solana",
     "address": "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1",
     "name": "Pump.fun",
@@ -1331,16 +1118,16 @@
     ],
     "metrics": {
       "price_usd": 0.002255,
-      "liquidity_usd": 2050324.45,
-      "volume_24h_usd": 79243.7,
+      "liquidity_usd": 2050327.96,
+      "volume_24h_usd": 114241.91,
       "volume_1h_usd": 0.0,
       "buys_1h": 0.0,
       "sells_1h": 0.0,
-      "buys_24h": 6.0,
-      "sells_24h": 5.0,
+      "buys_24h": 7.0,
+      "sells_24h": 6.0,
       "change_1h_pct": 0.0,
       "change_24h_pct": 0.0,
-      "age_minutes": 199815.1600720744
+      "age_minutes": 199998.38882084555
     },
     "returns": {
       "5m_pct": 0.0,
@@ -1363,7 +1150,7 @@
         "Developer ownership UNKNOWN; no matching holder data",
         "Bundle concentration UNKNOWN in provider report"
       ],
-      "rugcheck_score": 14978,
+      "rugcheck_score": 14976,
       "rugcheck_risks": [
         {
           "name": "High market cap per holder",
@@ -1375,9 +1162,9 @@
         {
           "name": "Low Liquidity",
           "level": "danger",
-          "value": "$22.85",
+          "value": "$24.63",
           "description": "Low amount of liquidity in the token pool",
-          "score": 2977
+          "score": 2975
         },
         {
           "name": "Copycat token",
@@ -1392,7 +1179,7 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:14.538648+00:00",
+    "timestamp": "2026-12-19T02:40:26.978558+00:00",
     "chain": "solana",
     "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
     "name": "Unknown",
@@ -1409,25 +1196,25 @@
     ],
     "risks": [],
     "metrics": {
-      "price_usd": 0.002676,
-      "liquidity_usd": 188613.23,
-      "volume_24h_usd": 41872.43,
-      "volume_1h_usd": 3607.42,
-      "buys_1h": 15.0,
-      "sells_1h": 22.0,
-      "buys_24h": 400.0,
-      "sells_24h": 343.0,
-      "change_1h_pct": 1.69,
-      "change_24h_pct": 1.9,
-      "age_minutes": 105427.35897671305
+      "price_usd": 0.002862,
+      "liquidity_usd": 195173.66,
+      "volume_24h_usd": 43159.69,
+      "volume_1h_usd": 1032.0,
+      "buys_1h": 19.0,
+      "sells_1h": 15.0,
+      "buys_24h": 424.0,
+      "sells_24h": 364.0,
+      "change_1h_pct": 0.82,
+      "change_24h_pct": 10.54,
+      "age_minutes": 105610.56630856526
     },
     "returns": {
-      "5m_pct": -1.5090172984909778,
-      "15m_pct": -1.5090172984909778,
-      "30m_pct": -1.5090172984909778,
-      "60m_pct": -1.5090172984909778,
-      "240m_pct": 12.959054453355856,
-      "1440m_pct": 1.9040365575019091
+      "5m_pct": 6.950672645739919,
+      "15m_pct": 6.950672645739919,
+      "30m_pct": 6.950672645739919,
+      "60m_pct": 6.950672645739919,
+      "240m_pct": 5.3367684946632465,
+      "1440m_pct": 8.987052551408992
     },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
@@ -1449,58 +1236,120 @@
     "risk_status": "UNKNOWN"
   },
   {
-    "timestamp": "2026-12-18T23:37:16.327657+00:00",
+    "timestamp": "2026-12-19T02:40:38.767802+00:00",
     "chain": "solana",
-    "address": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
-    "name": "Unknown",
-    "symbol": "UNKNOWN",
-    "pair_address": "CHNLEpsmGFWTG6fRwxXZbeNyiogbsZEFSRp4sWMUhAAW",
-    "url": "https://dexscreener.com/solana/chnlepsmgfwtg6frwxxzbenyiogbszefsrp4swmuhaaw",
+    "address": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc",
+    "name": "Gamestop xStock",
+    "symbol": "GMEx",
+    "pair_address": "hSQxf9L7Tpwf1PKjWWSbnew2vyTPpGrfWwNa4gq2n2x",
+    "url": "https://dexscreener.com/solana/hsqxf9l7tpwf1pkjwwsbnew2vytppgrfwwna4gq2n2x",
     "sources": [
       "DexScreener"
     ],
-    "score": 31,
+    "score": 28,
     "reasons": [
-      "Minimum liquidity reached",
+      "Strong liquidity",
       "Minimum volume reached"
     ],
-    "risks": [],
+    "risks": [
+      "Limited transaction data"
+    ],
     "metrics": {
-      "price_usd": 4.643e-05,
-      "liquidity_usd": 16147.37,
-      "volume_24h_usd": 27115.93,
-      "volume_1h_usd": 556.01,
-      "buys_1h": 15.0,
-      "sells_1h": 14.0,
-      "buys_24h": 468.0,
-      "sells_24h": 550.0,
-      "change_1h_pct": 7.65,
-      "change_24h_pct": -19.65,
-      "age_minutes": 6610.505460542806
+      "price_usd": 21.4,
+      "liquidity_usd": 186597.99,
+      "volume_24h_usd": 27828.78,
+      "volume_1h_usd": 0.0,
+      "buys_1h": 0.0,
+      "sells_1h": 0.0,
+      "buys_24h": 214.0,
+      "sells_24h": 246.0,
+      "change_1h_pct": 0.0,
+      "change_24h_pct": 1.33,
+      "age_minutes": 189458.22946277264
     },
     "returns": {
-      "5m_pct": -1.839323467230436,
-      "15m_pct": -1.839323467230436,
-      "30m_pct": -1.839323467230436,
-      "60m_pct": -1.839323467230436
+      "5m_pct": 1.0387157695939564,
+      "15m_pct": 1.0387157695939564,
+      "30m_pct": 1.0387157695939564,
+      "60m_pct": 1.0387157695939564,
+      "240m_pct": 1.0387157695939564,
+      "1440m_pct": 1.2778040700425874
     },
     "mode": "PAPER_ONLY",
     "onchain_checks": {
       "skip": true,
       "verified": false,
-      "hard_block": false,
-      "status": "UNKNOWN",
-      "developer_wallet": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+      "hard_block": true,
+      "status": "FLAGGED",
+      "developer_wallet": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
       "developer_holding_pct": null,
       "bundle_pct": null,
       "reasons": [
         "Developer ownership UNKNOWN; no matching holder data",
-        "Bundle concentration UNKNOWN in provider report"
+        "Bundle concentration UNKNOWN in provider report",
+        "RugCheck reports a potentially severe risk"
       ],
-      "rugcheck_score": 1,
-      "rugcheck_risks": []
+      "rugcheck_score": 150408,
+      "rugcheck_risks": [
+        {
+          "name": "Mint Authority still enabled",
+          "level": "danger",
+          "value": "",
+          "description": "More tokens can be minted by the owner",
+          "score": 50000
+        },
+        {
+          "name": "Permanent Control Enabled",
+          "level": "danger",
+          "value": "",
+          "description": "The token creator can permanently control all tokens",
+          "score": 50000
+        },
+        {
+          "name": "Freeze Authority still enabled",
+          "level": "danger",
+          "value": "",
+          "description": "Tokens can be frozen and prevented from trading",
+          "score": 25000
+        },
+        {
+          "name": "Top 10 holders high ownership",
+          "level": "danger",
+          "value": "",
+          "description": "The top 10 users hold more than 70% token supply",
+          "score": 9647
+        },
+        {
+          "name": "Single holder ownership",
+          "level": "warn",
+          "value": "26.48%",
+          "description": "One user holds a large amount of the token supply",
+          "score": 8427
+        },
+        {
+          "name": "Single holder ownership",
+          "level": "danger",
+          "value": "57.79%",
+          "description": "One user holds a large amount of the token supply",
+          "score": 5779
+        },
+        {
+          "name": "High ownership",
+          "level": "danger",
+          "value": "",
+          "description": "The top users hold more than 80% token supply",
+          "score": 1454
+        },
+        {
+          "name": "Mutable metadata",
+          "level": "warn",
+          "value": "",
+          "description": "Token metadata can be changed by the owner",
+          "score": 100
+        }
+      ]
     },
     "paper_eligible": false,
-    "risk_status": "UNKNOWN"
+    "risk_status": "FLAGGED"
   }
 ]
